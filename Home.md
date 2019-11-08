@@ -8,6 +8,7 @@ With a distributed key generation and signing algorithm, **private keys are no l
 For example, if an individual loses a device with sensitive data, they can stop non-permissioned access from the device while retaining access from another sharded key they have stored elsewhere.  Or, financial organizations can implement compliance and access controls where-in both a compliance officer along with department head must sign before a trader can access funds.
 
 ## What is TSS
+Threshold Signature Scheme
 
 ## What is ECDSA
 
