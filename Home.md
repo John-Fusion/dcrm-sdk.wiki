@@ -4,8 +4,7 @@ Fusion's Distributed Control Rights Management (DCRM) was built to address cross
 
 
 **Additional Reference Material**
-
-[DCRM Yellow Paper](https://docs.wixstatic.com/ugd/76b9ac_4b32719f01374efdbef5f24fe08403e8.pdf)
-[Introduction to DCRM Part 1](https://medium.com/fusionfoundation/blockchain-technology-breakthrough-pushes-the-global-financial-revolution-forward-3ec1c6630c52)
-[Introduction to DCRM Part 2](https://medium.com/fusionfoundation/realizing-the-internet-of-value-now-closer-thanks-to-new-blockchain-technology-breakthrough-7246c80167e6)
-[Comparison of Interoperability](https://medium.com/@kczrh/digital-assets-hit-the-wealth-management-main-stream-now-is-the-time-to-know-how-much-is-chain-fd35bb09879f)
+1. [DCRM Yellow Paper](https://docs.wixstatic.com/ugd/76b9ac_4b32719f01374efdbef5f24fe08403e8.pdf)
+1. [Introduction to DCRM Part 1](https://medium.com/fusionfoundation/blockchain-technology-breakthrough-pushes-the-global-financial-revolution-forward-3ec1c6630c52)
+1. [Introduction to DCRM Part 2](https://medium.com/fusionfoundation/realizing-the-internet-of-value-now-closer-thanks-to-new-blockchain-technology-breakthrough-7246c80167e6)
+1. [Comparison of Interoperability](https://medium.com/@kczrh/digital-assets-hit-the-wealth-management-main-stream-now-is-the-time-to-know-how-much-is-chain-fd35bb09879f)
