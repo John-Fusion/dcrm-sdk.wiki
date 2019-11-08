@@ -3,7 +3,7 @@
 Fusion's Distributed Control Rights Management (DCRM) was built to address cross-chain interoperability through a decentralized custodian model.  It uses the latest cryptography technologies in Threshold Signature Scheme (TSS) for Elliptic Curve Digital Signature Algorithm (ECDSA) to provide a distributed key generation and transaction signing algorithm.  This technology was developed for over a year, with the feedback of 4 leading cryptographers such as Rosario Gennaro and Dr. Pascal Paillier.  
 
 ## Why do I care?
-With a distributed key generation and signing algorithm, **private keys are no longer a single point of failure**.  Access to wallets or any data that needs protection is now distributed among N number of parties or devices. In the world of blockchain, which relies on private keys to prove ownership of assets, DCRM greatly increases the security while mitigating risk of lost keys. 
+With a distributed key generation and signing algorithm, **private keys are no longer a single point of failure**.  Access to wallets or any data that needs protection is now distributed among N number of parties or devices. For blockchains, which relies solely on private keys to prove ownership of assets, DCRM greatly increases the security while mitigating risk of lost keys. 
 
 For example, if an individual loses a device with sensitive data, they can stop non-permissioned access from the device while retaining access from another sharded key they have stored elsewhere.  Or, financial organizations can implement compliance and access controls where-in both a compliance officer along with department head must sign before a trader can access funds.
 
