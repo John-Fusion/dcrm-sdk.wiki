@@ -1,5 +1,5 @@
 # Introduction
-## What is It?
+## What is DCRM?
 Fusion's Distributed Control Rights Management (DCRM) was built to address cross-chain interoperability through a decentralized custodian model.  It uses the latest cryptography technologies in Threshold Signature Scheme (TSS) for Elliptic Curve Digital Signature Algorithm (ECDSA) to provide a distributed key generation and transaction signing algorithm.  This technology was developed for over a year, with the feedback of 4 leading cryptographers such as Rosario Gennaro and Dr. Pascal Paillier.  
 
 ## Why do I care?
